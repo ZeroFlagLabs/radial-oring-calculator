@@ -1,7 +1,11 @@
 # Static & Dynamic Radial O-Ring Calculator
 
-**ZeroFlagLabs | Windows desktop application | v2.1.14**
+**ZeroFlagLabs | Windows desktop application | v2.1.15**
 
+
+## v2.1.15 dialogue colour maintenance
+
+Application-owned dialogues now use the approved pale blue-grey background, white content panels and matching blue tab palette. Existing geometry, controls, calculation methods and reference data are unchanged.
 
 ## v2.1.14 dialogue consistency maintenance
 
